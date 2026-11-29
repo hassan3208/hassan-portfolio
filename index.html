@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan Imran - Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animation Layer -->
+    <div class="animation-container">
+        <canvas id="scroll-canvas"></canvas>
+        <div class="bg-overlay"></div>
+    </div>
+    
+    <!-- Main Scrollable Content -->
+    <main class="content">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="logo">HASSAN</div>
+            <div class="nav-pill">
+                <a href="#about" class="active">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#services">Services</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#start" class="btn btn-primary">Start a Project <span class="arrow">↗</span></a>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-top-text">Hi, I am</div>
+            <h1 class="huge-title">Hassan<br>Imran</h1>
+            
+            <!-- In the original design, a person's image overlaps here. 
+                 Since we have a video background, leaving it open looks great too! -->
+            
+            <div class="hero-bottom">
+                <div class="hero-left">
+                    <div class="trusted-badge">
+                        <span class="dot"></span> Trusted by 200+ clients
+                    </div>
+                    <h2>Websites that turn<br>visitors into clients</h2>
+                    <div class="actions">
+                        <a href="#start" class="btn btn-primary">Start a Project <span class="arrow">↗</span></a>
+                        <a href="#work" class="btn btn-transparent">View My Work ↘</a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="glass-card">
+                        <div class="avatars">
+                            <div class="avatar" style="background-color: #fca311;"></div>
+                            <div class="avatar" style="background-color: #14213d;"></div>
+                            <div class="avatar" style="background-color: #e5e5e5;"></div>
+                            <div class="avatar" style="background-color: #4a4e69;"></div>
+                            <div class="avatar" style="background-color: #9a8c98;"></div>
+                        </div>
+                        <p><strong>99.8%</strong> Of My Clients Are Satisfied<br>— Be One Of Them Today.</p>
+                        <div class="tags">
+                            <span class="tag">Free Consultation</span>
+                            <span class="tag">24h Response</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee -->
+        <div class="marquee-section">
+            <div class="marquee-content">
+                <span>6 YEARS EXPERIENCE ✦ 299+ DELIVERIES ✦ 99% POSITIVE REVIEWS ✦ </span>
+                <span>6 YEARS EXPERIENCE ✦ 299+ DELIVERIES ✦ 99% POSITIVE REVIEWS ✦ </span>
+                <span>6 YEARS EXPERIENCE ✦ 299+ DELIVERIES ✦ 99% POSITIVE REVIEWS ✦ </span>
+                <span>6 YEARS EXPERIENCE ✦ 299+ DELIVERIES ✦ 99% POSITIVE REVIEWS ✦ </span>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-label">
+                <span class="dot"></span> About Me
+            </div>
+            <div class="about-content">
+                <h3>Hey there, I'm Hassan — a web developer and UI/UX designer. I bridge the gap between aesthetic brilliance and technical precision. I don't just build sites that look expensive; I build systems designed to scale your business and dominate your niche.</h3>
+                <div class="actions">
+                    <a href="#start" class="btn btn-primary">Start a Project <span class="arrow">↗</span></a>
+                    <a href="#work" class="btn btn-transparent">View My Work ↘</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Logos -->
+        <section class="clients-section">
+            <div class="client-logo">Blistex</div>
+            <div class="client-logo">DIXIE DOWNS</div>
+            <div class="client-logo">rogue</div>
+            <div class="client-logo">Perfect</div>
+            <div class="client-logo">CD.PET</div>
+            <div class="client-logo">Trava</div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-heading">
+                <div class="badge"><span class="dot"></span> Some Recent Projects</div>
+                <h2>Selected Work That Delivers Results</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image-wrapper" style="background: linear-gradient(135deg, #d4c5a9, #a39274);">
+                        <!-- Placeholder for project image -->
+                        <div class="mockup">Lawyer Landing Page</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Lawyer Alexander's Landing Page</h3>
+                        <p>Designed To Turn Visitors Into Consultation Bookings.</p>
+                        <span class="pill">Web Design</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image-wrapper" style="background: linear-gradient(135deg, #a3d2e6, #74a9c2);">
+                        <div class="mockup">Trava Mobile</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>KeyPharma Company's Trava Product Website</h3>
+                        <p>Built To Guide Customers From Discovery To Purchase.</p>
+                        <span class="pill">Web Development</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image-wrapper" style="background: linear-gradient(135deg, #1c1c1c, #000000);">
+                        <div class="mockup">Hebrew Agency</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Hebrew Marketing Agency's Website</h3>
+                        <p>Showcases services and attracts new business clients.</p>
+                        <span class="pill">Web Development</span>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image-wrapper" style="background: linear-gradient(135deg, #e6f0fa, #b8cce0);">
+                        <div class="mockup">Robert's Landing</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Robert's Legal Landing Page</h3>
+                        <p>Converts first-time visitors into legal leads.</p>
+                        <span class="pill">Web Design</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="section-heading" style="text-align: center; margin-bottom: 4rem;">
+                <div class="badge" style="display: inline-block;"><span class="dot"></span> Client Feedback</div>
+                <h2 style="font-size: 3rem; margin-top: 1rem;">What They Say About My Work</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="quote">"Hassan transformed our online presence completely. The new website is not only stunning but has doubled our conversion rate in just one month. Highly recommended!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar" style="background-color: #fca311;"></div>
+                        <div class="client-details">
+                            <h4>Sarah Jenkins</h4>
+                            <span>Marketing Director, TechFlow</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="quote">"Working with Hassan was a breeze. He understood our vision immediately and delivered a product that exceeded all our expectations. His attention to detail is unmatched."</p>
+                    <div class="client-info">
+                        <div class="client-avatar" style="background-color: #e5e5e5;"></div>
+                        <div class="client-details">
+                            <h4>Michael Chen</h4>
+                            <span>Founder, Elevate Startup</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Padding block at bottom to ensure enough scroll for the animation if needed -->
+        <div style="height: 50vh;"></div>
+        
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <p>&copy; 2026 Hassan. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/hsnx/">LinkedIn</a>
+                    <a href="https://github.com/hassan3208">GitHub</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
