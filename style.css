@@ -407,3 +407,257 @@ h1, h2, h3 { font-weight: normal; }
     font-size: 0.85rem;
     color: #aaa;
 }
+
+@media (max-width: 900px) {
+    .content {
+        padding: 1.5rem 2rem;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 3rem;
+    }
+
+    .nav-pill {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-pill a {
+        padding-right: 0.9rem;
+        padding-left: 0.9rem;
+    }
+
+    .huge-title {
+        font-size: clamp(7rem, 20vw, 12rem);
+        letter-spacing: -2px;
+    }
+
+    .hero-bottom {
+        flex-wrap: wrap;
+        gap: 2rem;
+        padding: 0 2%;
+    }
+
+    .hero-left {
+        flex: 1 1 360px;
+    }
+
+    .hero-right {
+        flex: 1 1 280px;
+    }
+
+    .hero-right .glass-card {
+        max-width: none;
+    }
+
+    .hero-left h2 {
+        font-size: 2.2rem;
+    }
+
+    .about-section {
+        gap: 2rem;
+        padding: 6rem 0;
+    }
+
+    .about-label {
+        flex-basis: 150px;
+    }
+
+    .about-content h3 {
+        font-size: 2rem;
+    }
+
+    .clients-section {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-items: center;
+        gap: 2rem;
+    }
+
+    .section-heading h2 {
+        font-size: 3rem;
+    }
+
+    .projects-grid,
+    .testimonials-grid {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .content {
+        padding: 1rem 1.25rem;
+    }
+
+    .navbar {
+        gap: 0.75rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    .navbar > .btn {
+        padding: 0.65rem 0.85rem;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+
+    .nav-pill {
+        justify-content: flex-start;
+        gap: 0.15rem;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-pill::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-pill a {
+        flex: 0 0 auto;
+        padding: 0.55rem 0.75rem;
+        font-size: 0.8rem;
+    }
+
+    .hero {
+        padding-bottom: 4rem;
+    }
+
+    .hero-top-text {
+        margin: 0 0 -0.5rem 4%;
+        font-size: 1rem;
+    }
+
+    .huge-title {
+        font-size: clamp(5rem, 20vw, 7.5rem);
+        letter-spacing: -1px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2rem;
+        margin-top: 1.5rem;
+        padding: 0;
+    }
+
+    .hero-left h2 {
+        font-size: clamp(1.8rem, 8vw, 2.3rem);
+        margin-bottom: 1.5rem;
+    }
+
+    .hero-left .actions,
+    .about-content .actions {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .btn {
+        padding: 0.75rem 1rem;
+    }
+
+    .hero-right .glass-card {
+        max-width: none;
+    }
+
+    .glass-card .tags {
+        flex-wrap: wrap;
+    }
+
+    .marquee-section {
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        padding: 1rem 0;
+    }
+
+    .marquee-content {
+        font-size: 1.8rem;
+    }
+
+    .about-section {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 4rem 0;
+    }
+
+    .about-label {
+        flex-basis: auto;
+    }
+
+    .about-content h3 {
+        font-size: 1.6rem;
+        line-height: 1.4;
+        margin-bottom: 1.75rem;
+    }
+
+    .clients-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.75rem 1rem;
+        padding: 3rem 0;
+        font-size: 0.95rem;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+
+    .projects-section,
+    .testimonials-section {
+        padding: 4rem 0;
+    }
+
+    .section-heading {
+        margin-bottom: 2.5rem;
+    }
+
+    .section-heading h2,
+    .testimonials-section .section-heading h2 {
+        font-size: 2.2rem !important;
+    }
+
+    .projects-grid,
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .project-card:nth-child(even) {
+        margin-top: 0;
+    }
+
+    .project-image-wrapper {
+        border-radius: 1rem;
+    }
+
+    .project-image-wrapper .mockup {
+        font-size: 1.5rem;
+    }
+
+    .project-info h3 {
+        font-size: 1.5rem;
+    }
+
+    .testimonial-card {
+        padding: 1.5rem;
+        border-radius: 1rem;
+    }
+
+    .testimonial-card .quote {
+        font-size: 1rem;
+    }
+
+    .site-footer {
+        margin-top: 2rem;
+        padding: 2rem 0;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
