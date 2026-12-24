@@ -1,0 +1,376 @@
+{
+  "profile": {
+    "firstName": "Hassan",
+    "lastName": "Imran",
+    "role": "Full-Stack AI & Automation Engineer",
+    "tagline": "I build intelligent systems that take the busywork out of business.",
+    "intro": "Hey there, I'm Hassan. I build intelligent systems that turn complex business processes into seamless, automated experiences.",
+    "heroLines": [
+      "AI that does real work",
+      "Automation that runs itself",
+      "Software people enjoy using"
+    ],
+    "about": [
+      "As a Full-Stack AI & Automation Engineer, I bring ideas to life by combining AI, smart automation, and custom software to solve real-world problems.",
+      "I work across the whole product: the interface people see, the services behind it, and the automations that connect it to the tools a business already uses.",
+      "I like projects where the result is easy to feel. Fewer manual steps, faster answers, and a website that turns visitors into clients."
+    ],
+    "marquee": [
+      "6 years experience",
+      "299+ deliveries",
+      "99% positive reviews"
+    ],
+    "clients": [
+      "Blistex",
+      "Dixie Downs",
+      "Rogue",
+      "Perfect",
+      "CD.PET",
+      "Trava"
+    ],
+    "stats": [
+      {
+        "value": "6",
+        "label": "Years of experience"
+      },
+      {
+        "value": "299+",
+        "label": "Deliveries"
+      },
+      {
+        "value": "200+",
+        "label": "Clients"
+      },
+      {
+        "value": "99%",
+        "label": "Positive reviews"
+      }
+    ],
+    "availability": "Free consultation, reply within 24 hours",
+    "location": "",
+    "email": "hassanimran1226@gmail.com",
+    "photo": "",
+    "resumeUrl": "",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/hsnx/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hassan3208"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "ai-support-assistant",
+      "title": "AI Support Assistant",
+      "category": "AI & Automation",
+      "summary": "A chat assistant that answers customer questions from a company's own documents.",
+      "description": [
+        "Sample project: replace this text with your own from the admin page.",
+        "The assistant searches the company's documents first, answers from what it finds, and hands the conversation to a person when it isn't sure."
+      ],
+      "highlights": [
+        "Answers grounded in company documents",
+        "Hand-off to a human when needed",
+        "Embeds on any website with one script"
+      ],
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "PostgreSQL",
+        "pgvector"
+      ],
+      "client": "Sample project",
+      "role": "Full-stack & AI",
+      "year": "2026",
+      "color": "#d4141a",
+      "image": "",
+      "liveUrl": "https://rangista.shop",
+      "repoUrl": "https://github.com",
+      "featured": true
+    },
+    {
+      "slug": "trava-product-website",
+      "title": "Trava Product Website",
+      "category": "Web Development",
+      "summary": "KeyPharma's product site, built to guide customers from discovery to purchase.",
+      "description": [
+        "KeyPharma needed a home for Trava that explains the product quickly and leads people to buy it.",
+        "The pages follow the questions a customer asks, in the order they ask them, and work just as well on a phone."
+      ],
+      "highlights": [
+        "Clear path from discovery to purchase",
+        "Mobile-first product pages"
+      ],
+      "tech": [
+        "React",
+        "Node.js",
+        "CSS"
+      ],
+      "client": "KeyPharma",
+      "role": "Web development",
+      "year": "2025",
+      "color": "#74a9c2",
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "featured": true
+    },
+    {
+      "slug": "workflow-autopilot",
+      "title": "Workflow Autopilot",
+      "category": "AI & Automation",
+      "summary": "Connects forms, email and spreadsheets so routine office work happens on its own.",
+      "description": [
+        "Sample project: replace this text with your own from the admin page.",
+        "Incoming requests are read, sorted and sent to the right place. A person only steps in to approve the unusual ones."
+      ],
+      "highlights": [
+        "Reads and sorts incoming requests",
+        "Approval step for unusual cases",
+        "Activity log for every run"
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "n8n",
+        "PostgreSQL"
+      ],
+      "client": "Sample project",
+      "role": "Automation",
+      "year": "2025",
+      "color": "#2b3050",
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "featured": true
+    },
+    {
+      "slug": "hebrew-marketing-agency",
+      "title": "Hebrew Marketing Agency",
+      "category": "Web Development",
+      "summary": "An agency website that showcases services and attracts new business clients.",
+      "description": [
+        "A marketing agency wanted a site that shows what they do and brings in new business.",
+        "Each service has its own page with a direct way to get in touch."
+      ],
+      "highlights": [
+        "Service pages with direct enquiries",
+        "Right-to-left layout support"
+      ],
+      "tech": [
+        "React",
+        "CSS"
+      ],
+      "client": "Hebrew Marketing Agency",
+      "role": "Web development",
+      "year": "2025",
+      "color": "#e9e9ee",
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "featured": true
+    },
+    {
+      "slug": "lawyer-alexander",
+      "title": "Lawyer Alexander",
+      "category": "Web Design",
+      "summary": "A landing page designed to turn visitors into consultation bookings.",
+      "description": [
+        "Alexander needed one page that builds trust quickly and makes booking a consultation the obvious next step."
+      ],
+      "highlights": [
+        "Single clear action: book a consultation",
+        "Designed for phones first"
+      ],
+      "tech": [
+        "Figma",
+        "HTML",
+        "CSS"
+      ],
+      "client": "Alexander",
+      "role": "Web design",
+      "year": "2024",
+      "color": "#c3ae86",
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "featured": false
+    },
+    {
+      "slug": "roberts-legal",
+      "title": "Robert's Legal",
+      "category": "Web Design",
+      "summary": "A legal landing page that converts first-time visitors into leads.",
+      "description": [
+        "A focused landing page for a legal practice, written and laid out for people visiting for the first time."
+      ],
+      "highlights": [
+        "Plain-language service overview",
+        "Short enquiry form"
+      ],
+      "tech": [
+        "Figma",
+        "HTML",
+        "CSS"
+      ],
+      "client": "Robert",
+      "role": "Web design",
+      "year": "2024",
+      "color": "#8fa9c7",
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "featured": false
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full-Stack AI & Automation Engineer",
+      "company": "Your current company",
+      "location": "Remote",
+      "start": "2024",
+      "end": "",
+      "summary": "Sample entry: edit it from the admin page. Building AI assistants and automations, from the database to the interface.",
+      "highlights": [
+        "Design and ship AI features end to end",
+        "Connect business tools into automated workflows"
+      ],
+      "tech": [
+        "Next.js",
+        "Python",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "role": "Full-Stack Developer",
+      "company": "Your previous company",
+      "location": "Remote",
+      "start": "2022",
+      "end": "2024",
+      "summary": "Sample entry: edit it from the admin page. Built and maintained web applications for clients in several industries.",
+      "highlights": [
+        "Delivered client websites and dashboards",
+        "Built REST APIs and integrations"
+      ],
+      "tech": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "role": "Web Developer",
+      "company": "Freelance",
+      "location": "Remote",
+      "start": "2020",
+      "end": "2022",
+      "summary": "Sample entry: edit it from the admin page. Designed and built landing pages and business websites.",
+      "highlights": [
+        "Landing pages built around one clear action",
+        "Responsive websites for small businesses"
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "AI assistants",
+      "summary": "Chat and voice assistants that answer from your own documents and know when to call a person.",
+      "points": [
+        "Support and sales chatbots",
+        "Document search",
+        "Internal knowledge assistants"
+      ]
+    },
+    {
+      "title": "Business automation",
+      "summary": "The repetitive work between your tools, done automatically and logged so you can check it.",
+      "points": [
+        "Email and CRM workflows",
+        "Reports and data entry",
+        "Approvals and alerts"
+      ]
+    },
+    {
+      "title": "Web applications",
+      "summary": "Custom software from the database to the interface, built to be used every day.",
+      "points": [
+        "Dashboards and portals",
+        "APIs and integrations",
+        "Payments and accounts"
+      ]
+    },
+    {
+      "title": "Websites that convert",
+      "summary": "Fast, animated websites and landing pages that turn visitors into clients.",
+      "points": [
+        "Landing pages",
+        "Company websites",
+        "Redesigns"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI & automation",
+      "items": [
+        "Python",
+        "LangGraph",
+        "RAG",
+        "Prompt design",
+        "n8n",
+        "Webhooks"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Motion",
+        "CSS"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "Node.js",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "REST APIs"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Git",
+        "Docker",
+        "Vercel",
+        "Figma"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Hassan transformed our online presence completely. The new website is not only stunning but has doubled our conversion rate in just one month. Highly recommended!",
+      "name": "Sarah Jenkins",
+      "title": "Marketing Director, TechFlow"
+    },
+    {
+      "quote": "Working with Hassan was a breeze. He understood our vision immediately and delivered a product that exceeded all our expectations. His attention to detail is unmatched.",
+      "name": "Michael Chen",
+      "title": "Founder, Elevate Startup"
+    }
+  ]
+}
