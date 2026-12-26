@@ -62,12 +62,11 @@
   "projects": [
     {
       "slug": "ai-support-assistant",
-      "title": "AI Support Assistant",
+      "title": "Proposal Writer AI Agent",
       "category": "AI & Automation",
-      "summary": "A chat assistant that answers customer questions from a company's own documents.",
+      "summary": "An agent that converts client requirements into a complete proposal",
       "description": [
-        "Sample project: replace this text with your own from the admin page.",
-        "The assistant searches the company's documents first, answers from what it finds, and hands the conversation to a person when it isn't sure."
+        "An AI-powered proposal generation tool that converts client requirements into professional business proposals using a multi-agent workflow. Built with LangChain, LangGraph, and Streamlit, it automates scope writing, budget & timeline estimation, and PDF generation, leveraging the Google Gemini API for high-quality outputs."
       ],
       "highlights": [
         "Answers grounded in company documents",
@@ -75,8 +74,8 @@
         "Embeds on any website with one script"
       ],
       "tech": [
-        "Next.js",
-        "TypeScript",
+        "Python",
+        "Langraph",
         "Python",
         "PostgreSQL",
         "pgvector"
@@ -85,7 +84,7 @@
       "role": "Full-stack & AI",
       "year": "2026",
       "color": "#d4141a",
-      "image": "",
+      "image": "/uploads/35c64f2ac7ae267a.jpg",
       "liveUrl": "https://rangista.shop",
       "repoUrl": "https://github.com",
       "featured": true
