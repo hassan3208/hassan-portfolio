@@ -16,29 +16,26 @@
       "I like projects where the result is easy to feel. Fewer manual steps, faster answers, and a website that turns visitors into clients."
     ],
     "marquee": [
-      "6 years experience",
-      "299+ deliveries",
+      "3 years experience",
+      "5+ deliveries",
       "99% positive reviews"
     ],
     "clients": [
-      "Blistex",
-      "Dixie Downs",
-      "Rogue",
-      "Perfect",
-      "CD.PET",
-      "Trava"
+      "Openborder",
+      "Merclex",
+      "Rangista"
     ],
     "stats": [
       {
-        "value": "6",
+        "value": "3",
         "label": "Years of experience"
       },
       {
-        "value": "299+",
+        "value": "5+",
         "label": "Deliveries"
       },
       {
-        "value": "200+",
+        "value": "5+",
         "label": "Clients"
       },
       {
